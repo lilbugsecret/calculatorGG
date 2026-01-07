@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giao diện Máy tính Google</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <input type="text" id="display" value="0" disabled />
+      <div class="buttons">
+        <button class="btn-top" onclick="setMode('Rad')">Rad</button>
+        <button class="btn-top">⋮</button>
+        <button onclick="append('!')">x!</button>
+        <button onclick="append('(')">(</button>
+        <button onclick="append(')')">)</button>
+        <button onclick="append('%')">%</button>
+        <button class="btn-top" onclick="clearDisplay()">AC</button>
+
+        <button onclick="append('Inv')">Inv</button>
+        <button onclick="append('sin(')">sin</button>
+        <button onclick="append('ln(')">ln</button>
+        <button class="btn-number" onclick="append('7')">7</button>
+        <button class="btn-number" onclick="append('8')">8</button>
+        <button class="btn-number" onclick="append('9')">9</button>
+        <button onclick="append('/')">÷</button>
+
+        <button onclick="append('π')">π</button>
+        <button onclick="append('cos(')">cos</button>
+        <button onclick="append('log(')">log</button>
+        <button class="btn-number" onclick="append('4')">4</button>
+        <button class="btn-number" onclick="append('5')">5</button>
+        <button class="btn-number" onclick="append('6')">6</button>
+        <button onclick="append('*')">×</button>
+
+        <button onclick="append('e')">e</button>
+        <button onclick="append('tan(')">tan</button>
+        <button onclick="append('sqrt(')">√</button>
+        <button class="btn-number" onclick="append('1')">1</button>
+        <button class="btn-number" onclick="append('2')">2</button>
+        <button class="btn-number" onclick="append('3')">3</button>
+        <button onclick="append('-')">−</button>
+
+        <button onclick="ans()">Ans</button>
+        <button onclick="append('exp')">EXP</button>
+        <button onclick="append('**')">x<sup>y</sup></button>
+        <button class="btn-number" onclick="append('0')">0</button>
+        <button class="btn-number" onclick="append('.')">.</button>
+        <button class="btn-equal" onclick="calculate()">=</button>
+        <button onclick="append('+')">+</button>
+      </div>
+    </div>
+  </body>
+  <script src="js.js"></script>
+</html>
